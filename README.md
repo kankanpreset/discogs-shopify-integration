@@ -1,4 +1,4 @@
-# Discogs ↔ Shopify Sync (Barnhouse Vinyl)
+# Discogs ↔ Shopify Sync
 
 Keeps the Shopify store and the Discogs marketplace inventory in step, automatically, every 15 minutes via GitHub Actions.
 
